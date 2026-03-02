@@ -1,0 +1,195 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: sans-serif;
+}
+
+.container{
+    width: 900px;
+    height: 500px;
+    background-color: aliceblue;
+    margin: 10vh;
+    box-shadow: inset;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    border-radius: 15px;
+}
+
+.sidebar{
+    width: 350px;
+    height: 550px;
+    background-color: rgb(84, 84, 226);
+    margin: 15px 0 10px 10px;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.sidebar .name p{
+    color: white;
+    margin: 20px 0 0 20px;
+    font-size: 1em;
+}
+
+.sidebar .details h1{
+    color: white;
+    margin: 30px 0 0 15px;
+}
+
+.details p{
+    color: rgb(196, 192, 192);
+    margin: 25px 0 0 10px;
+}
+
+.display p{
+    padding: 8px;
+}
+
+.display{
+    width: 260px;
+    height: 170px;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    margin: 40px 0 0 2px;
+    padding: 3px;
+}
+
+img{
+    width: 60px;
+    height: 50px;
+    margin-left: 14px;
+    margin-top: 7px;
+}
+
+.names2{
+    color: white;
+    display: inline-block;
+}
+
+a{
+    color: blue;
+}
+
+.header h1{
+    font-size: 1em;
+}
+
+form{
+    margin-top: 20px;
+}
+
+legend{
+    color: gray;
+    font-size: small;
+}
+
+.project{
+    display: inline-block;
+    width: 180px;
+    height: 40px;
+    border: 2px solid rgb(54, 51, 51);
+    border-radius: 4px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.design{
+    display: inline-block;
+    width: 180px;
+    height: 40px;
+    border: 2px solid rgb(54, 51, 51);
+    border-radius: 4px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.radio p{
+    color: gray;
+    margin-top: 10px;
+}
+
+.project:hover, .design:hover{
+    color: blue;
+}
+
+.email{
+    display: block;
+    color: gray;
+    margin-top: 10px;
+    width: 450px;
+    height: 30px;
+    padding: 10px;
+    border: 2px solid rgb(180, 176, 176);
+}
+
+.password{
+    display: block;
+    color: gray;
+    margin-top: 10px;
+    width: 450px;
+    height: 30px;
+    padding: 10px;
+    border: 2px solid rgb(180, 176, 176);
+}
+
+.skills{
+    display: block;
+    color: gray;
+    margin-top: 10px;
+    width: 450px;
+    height: 20px;
+    padding: 10px;
+    border: 2px solid rgb(180, 176, 176);
+}
+
+button{
+    width: 200px;
+    height: 40px;
+    color: white;
+    background-color: rgb(84, 84, 226);
+    cursor: pointer;
+    display: block;
+    margin-top: 20px;
+    border: 1px solid rgb(84, 84, 226);
+}
+
+@media(max-width:1010px){
+    .container{
+       display: flex;
+      flex-direction: column;
+      display: block;
+      padding: 20px;
+      margin-left: -10px;
+      margin-top: 20px;
+      height: auto;
+      width: 100%;
+}
+ .sidebar, .display{
+     width: 100%;
+     height: auto;
+     /* margi/n: 0; */
+ }
+
+ .email{
+    max-width: 100%;
+ }
+ .password{
+    max-width: 100%;
+ }
+ .skills{
+    max-width: 100%;
+ }
+}
+
+@media(max-width:475){
+    .container{
+        width: 60%;
+    }
+    .project, .design{
+        display: block;
+        /* justify-content: space-between; */
+    }
+}
